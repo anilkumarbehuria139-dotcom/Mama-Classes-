@@ -2,13 +2,13 @@
   "CBSE Curriculum": {
     "url": "https://cbseacademic.nic.in/curriculum_2027.html",
     "status": 200,
-    "sha256": "90371008ddb66ae67263a47e1af3e08828b04a1511983d2ed3254afd01a588b5",
-    "checked_at": "2026-11-23T03:12:09.914360+00:00"
+    "sha256": "c1e81c67c3502c2a57fad85fff5b03fcf3550f20e37eb3bb64dc7bc687d97e1e",
+    "checked_at": "2026-11-30T03:19:51.313722+00:00"
   },
   "CBSE Circulars": {
     "url": "https://cbseacademic.nic.in/circulars.html",
     "status": 200,
-    "sha256": "4a840470d8f6f8ce329a2d0abe9a344fa653f7e8c99c68161c60364a88385d78",
-    "checked_at": "2026-11-23T03:12:11.658337+00:00"
+    "sha256": "23b1aec98343fb1cca278676c537ed138fba88bb15342369c5b8a22ebf56e292",
+    "checked_at": "2026-11-30T03:19:52.802203+00:00"
   }
 }
